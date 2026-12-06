@@ -1,17 +1,17 @@
 <div align="right">
-  <img src="https://github-readme-stats.vercel.app/api?username=Holymagi&show_icons=true&theme=transparent&hide_border=true" width="42%" align="right" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Holymagi&theme=transparent" width="42%" align="right" />
 </div>
 
 # Holymagi (Kishishako Magi) 🔻
 
 ### Hi there 👋 Welcome to my GitHub!
 
-* 🇮🇩 Indie dev & modder from **Indonesia**
-* 💻 Lead dev of **[MoeDev](https://moedev.eu.org)** (`tetoOS` / custom Windows & Linux builds)
-* 🎮 Nintendo Switch homebrew porter (**[Super3DXPlus-NX](https://github.com/Holymagi/Super3DXPlus-NX)**)
-* 🌐 Webdev & other projects: **[@dwikamiyakeaoi02020707-art](https://github.com/dwikamiyakeaoi02020707-art)** (`ymgi.tech`, `webflacplayer`, etc.)
-* 🛠️ Python, Batch, & Windows tweaking enthusiast
-* 🎵 Vocaloid / UTAU fan (Kasane Teto enjoyer)
+- 🇮🇩 Indie dev & modder from **Indonesia**
+- 💻 Lead dev of **[MoeDev](https://moedev.eu.org)** (`tetoOS` / custom Windows & Linux builds)
+- 🎮 Nintendo Switch homebrew porter (**[Super3DXPlus-NX](https://github.com/Holymagi/Super3DXPlus-NX)**)
+- 🌐 Webdev & other projects: **[@dwikamiyakeaoi02020707-art](https://github.com/dwikamiyakeaoi02020707-art)** (`ymgi.tech`, `webflacplayer`, etc.)
+- 🛠️ Python, Batch, & Windows tweaking enthusiast
+- 🎵 Vocaloid / UTAU fan (Kasane Teto enjoyer)
 
 <br clear="right"/>
 
@@ -20,8 +20,8 @@
 ### 📊 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Holymagi&layout=compact&theme=transparent&hide_border=true&custom_title=Holymagi%20(Native%20%26%20Tools)" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dwikamiyakeaoi02020707-art&layout=compact&theme=transparent&hide_border=true&custom_title=MoeDev%20(Webdev)" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Holymagi&theme=transparent" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dwikamiyakeaoi02020707-art&theme=transparent" width="48%" />
 </p>
 
 ---
